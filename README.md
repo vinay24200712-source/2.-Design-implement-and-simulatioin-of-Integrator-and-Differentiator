@@ -72,7 +72,7 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 
 
   **TABULATION:**
- 
+ <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/af170399-47f4-421f-9bfa-f168df2a37e8" />
 
 **MODEL CALCULATION:**
 
