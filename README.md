@@ -68,8 +68,7 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 
   **MODEL GRAPH:**
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/ffbf5e71-9328-4b29-bbc4-4b0d735308de" />
-<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/2df9a4da-3dfd-4a13-991a-f25600cf2fab" /
-
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/c9340a03-75e8-4916-9f95-4c7f9db524a1" />
 
 
   **TABULATION:**
